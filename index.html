@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antigravity Mark — Visual Analysis &amp; Brand Spec</title>
+    <meta
+      name="description"
+      content="Technical color, geometry, symmetry, and surface-contrast analysis of the full-color Antigravity icon, packaged cleanly for GitHub Pages."
+    />
+    <meta property="og:title" content="Antigravity Mark — Visual Analysis &amp; Brand Spec" />
+    <meta
+      property="og:description"
+      content="Interactive breakdown of color spectrum, pixel geometry, optical symmetry, and multi-surface legibility for antigravity-icon__full-color.png."
+    />
+    <meta property="og:image" content="assets/antigravity-icon__full-color.png" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="assets/antigravity-icon__full-color.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" id="nav-brand">
+          <img
+            src="assets/antigravity-icon__full-color.png"
+            alt="Antigravity icon"
+            width="28"
+            height="28"
+          />
+          <span>Antigravity Mark</span>
+        </a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+          <a href="#overview">Overview</a>
+          <a href="#color-system">Color System</a>
+          <a href="#geometry">Geometry</a>
+          <a href="#specs">Specs</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="assets/antigravity-icon__full-color.png"
+            download="antigravity-icon__full-color.png"
+            class="btn btn-primary btn-sm"
+            id="nav-download-btn"
+          >
+            Download PNG
+          </a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Asset Analysis &middot; antigravity-icon__full-color.png</p>
+            <h1>A balanced arch built for weightless clarity.</h1>
+            <p class="hero-lead">
+              An interactive visual audit of the full-color Antigravity mark. Every color token,
+              hue share, safe margin, and symmetry measurement on this page was extracted directly
+              from the 540&thinsp;&times;&thinsp;540 RGBA source asset.
+            </p>
+            <div class="hero-ctas">
+              <a href="#color-system" class="btn btn-primary" id="hero-explore-btn">Explore Analysis</a>
+              <button type="button" class="btn btn-secondary" id="hero-copy-css-btn">
+                Copy Palette CSS
+              </button>
+            </div>
+
+            <div class="metrics-row" aria-label="Key asset metrics">
+              <div class="metric-item">
+                <div class="metric-value">540&times;540</div>
+                <div class="metric-label">Canvas (px)</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-value">RGBA PNG</div>
+                <div class="metric-label">Transparent</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-value">99.21%</div>
+                <div class="metric-label">Symmetry</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-value">58.9 KB</div>
+                <div class="metric-label">File size</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage-card">
+            <div class="stage-viewport" id="hero-stage" data-surface="light">
+              <img
+                src="assets/antigravity-icon__full-color.png"
+                alt="Full-color Antigravity arch icon with blue, green, yellow, and coral mesh gradient"
+                class="stage-icon"
+                width="540"
+                height="540"
+              />
+            </div>
+            <div class="stage-toolbar">
+              <span class="stage-caption" id="stage-caption">Preview: #FFFFFF canvas</span>
+              <div class="segmented" role="group" aria-label="Preview background">
+                <button type="button" class="is-active" data-surface-btn="light" id="surface-btn-light">Light</button>
+                <button type="button" data-surface-btn="dark" id="surface-btn-dark">Dark</button>
+                <button type="button" data-surface-btn="checker" id="surface-btn-checker">Alpha</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="overview">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="section-kicker">01 &middot; Visual Character</p>
+              <h2>Form, weight, and optical balance</h2>
+              <p class="section-subtitle">
+                Three defining traits explain why the mark reads instantly at both favicon and hero scale.
+              </p>
+            </div>
+          </div>
+
+          <div class="insights-grid reveal">
+            <article class="insight-card">
+              <div class="insight-num">01 / SILHOUETTE</div>
+              <h3>Parabolic lift</h3>
+              <p>
+                Two outward-flaring legs converge smoothly into a generous rounded apex, suggesting an
+                abstract letter &ldquo;A&rdquo; or an ascending arch. The negative space below keeps the mark
+                light instead of heavy.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <div class="insight-num">02 / CHROMATICS</div>
+              <h3>Blue-anchored spectrum</h3>
+              <p>
+                Cool blue dominates 65.7% of opaque pixels across both legs and the inner curve, while
+                green, amber, and coral flare softly at the crown to bring warmth and energy without
+                harsh seams.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <div class="insight-num">03 / SPACING</div>
+              <h3>Generous transparency</h3>
+              <p>
+                Only 18.9% of the square canvas is opaque ink. Balanced outer margins (84&thinsp;px top,
+                85&thinsp;px bottom, 68&thinsp;px left, 71&thinsp;px right) give the icon built-in clear space
+                on tight UI surfaces.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="color-system">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="section-kicker">02 &middot; Color System</p>
+              <h2>Measured hue distribution &amp; palette</h2>
+              <p class="section-subtitle">
+                Click any swatch to copy its HEX code, or inspect the exact share of opaque pixels across
+                each hue band.
+              </p>
+            </div>
+          </div>
+
+          <div class="spectrum-panel reveal">
+            <div class="spectrum-top">
+              <h3 class="spectrum-title">Opaque Pixel Hue Breakdown</h3>
+              <span class="spectrum-readout" id="spectrum-readout">Mean RGB: #6089C1 (100% opaque area)</span>
+            </div>
+            <div class="spectrum-bar" id="spectrum-bar" role="list" aria-label="Hue distribution bar"></div>
+            <div class="spectrum-legend" id="spectrum-legend"></div>
+          </div>
+
+          <div class="swatches-grid reveal" id="swatches-grid"></div>
+
+          <div class="code-panel reveal">
+            <div class="code-header">
+              <span class="code-filename">palette-tokens.css</span>
+              <button type="button" class="copy-code-btn" id="copy-code-btn">Copy CSS</button>
+            </div>
+            <pre><code id="css-tokens-code">:root {
+  --ag-blue: #3185FF;        /* Peak leg &amp; inner arch blue (65.7% band) */
+  --ag-cyan: #2D8FE2;        /* Left lower-mid transition */
+  --ag-green: #94C657;       /* Peak upper-left crown green */
+  --ag-yellow: #E3B026;      /* Peak apex warm yellow */
+  --ag-amber: #E88333;       /* Top center crown pixel */
+  --ag-coral: #F44E3E;       /* Peak upper-right coral */
+  --ag-rose: #DE525A;        /* Upper-right edge anchor */
+  --ag-mean: #6089C1;        /* Overall mean RGB of opaque pixels */
+}</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="geometry">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="section-kicker">03 &middot; Geometry Inspector</p>
+              <h2>Interactive bounding &amp; pixel probes</h2>
+              <p class="section-subtitle">
+                Toggle optical guides directly over the source PNG and click any marker pin to inspect
+                its measured coordinate and RGB color.
+              </p>
+            </div>
+          </div>
+
+          <div class="inspector-grid reveal">
+            <div class="blueprint-card">
+              <div class="blueprint-stage" id="blueprint-stage">
+                <img
+                  src="assets/antigravity-icon__full-color.png"
+                  alt="Antigravity icon with optional bounding box, safe margin, axis, and color probe overlays"
+                  width="540"
+                  height="540"
+                />
+
+                <div class="overlay-margins" id="overlay-margins">
+                  <div class="margin-band margin-top"><span class="margin-tag top">84 px</span></div>
+                  <div class="margin-band margin-bottom"><span class="margin-tag bottom">85 px</span></div>
+                  <div class="margin-band margin-left"><span class="margin-tag left">68 px</span></div>
+                  <div class="margin-band margin-right"><span class="margin-tag right">71 px</span></div>
+                </div>
+
+                <div class="overlay-box" id="overlay-box">
+                  <span class="overlay-box-label">401 &times; 371 px (1.08 : 1)</span>
+                </div>
+
+                <div class="overlay-axis" id="overlay-axis">
+                  <span class="overlay-axis-label">Axis x=268 &middot; 99.21% sym</span>
+                </div>
+
+                <div class="overlay-pins" id="overlay-pins"></div>
+              </div>
+
+              <div class="toggle-bar" role="group" aria-label="Inspector overlay toggles">
+                <button type="button" class="toggle-chip is-active" data-layer="overlay-box" id="toggle-box" aria-pressed="true">
+                  Bounding Box
+                </button>
+                <button type="button" class="toggle-chip is-active" data-layer="overlay-margins" id="toggle-margins" aria-pressed="true">
+                  Safe Margins
+                </button>
+                <button type="button" class="toggle-chip is-active" data-layer="overlay-axis" id="toggle-axis" aria-pressed="true">
+                  Symmetry Axis
+                </button>
+                <button type="button" class="toggle-chip is-active" data-layer="overlay-pins" id="toggle-pins" aria-pressed="true">
+                  Sample Pins
+                </button>
+              </div>
+            </div>
+
+            <div class="inspector-side">
+              <div class="readout-card" id="pin-readout">
+                <div class="readout-header">
+                  <div class="readout-swatch" id="readout-swatch" style="background: #e88333;"></div>
+                  <div>
+                    <div class="readout-label">Active Sample Probe</div>
+                    <div class="readout-title" id="readout-title">Apex Top</div>
+                  </div>
+                </div>
+                <div class="readout-stats">
+                  <div class="readout-kv">
+                    <span>HEX</span>
+                    <strong id="readout-hex">#E88333</strong>
+                  </div>
+                  <div class="readout-kv">
+                    <span>RGB</span>
+                    <strong id="readout-rgb">232, 131, 51</strong>
+                  </div>
+                  <div class="readout-kv">
+                    <span>Pixel (x, y)</span>
+                    <strong id="readout-coord">(268, 102)</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="geometry-list">
+                <div class="geometry-row">
+                  <span>Glyph Bounding Box</span>
+                  <strong>x: 68&ndash;468, y: 84&ndash;454</strong>
+                </div>
+                <div class="geometry-row">
+                  <span>Aspect Ratio (Glyph)</span>
+                  <strong>1.081 : 1</strong>
+                </div>
+                <div class="geometry-row">
+                  <span>Center Apex Height</span>
+                  <strong>y=84 to y=283 (199 px)</strong>
+                </div>
+                <div class="geometry-row">
+                  <span>Opaque Fill Ratio</span>
+                  <strong>18.9% ink / 81.1% clear</strong>
+                </div>
+                <div class="geometry-row">
+                  <span>Horizontal Alpha Symmetry</span>
+                  <strong>99.21% match</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="specs">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="section-kicker">04 &middot; Surfaces &amp; Specifications</p>
+              <h2>Contrast tests &amp; technical sheet</h2>
+              <p class="section-subtitle">
+                Because the mark relies on vibrant mid-luminance hues, it remains legible on both bright
+                white and deep slate surfaces down to 16&thinsp;px.
+              </p>
+            </div>
+          </div>
+
+          <div class="surfaces-grid reveal">
+            <div class="surface-tile">
+              <div class="surface-preview is-light">
+                <img src="assets/antigravity-icon__full-color.png" alt="Icon on white background" />
+              </div>
+              <div class="surface-label">White <code>#FFFFFF</code></div>
+            </div>
+            <div class="surface-tile">
+              <div class="surface-preview is-mist">
+                <img src="assets/antigravity-icon__full-color.png" alt="Icon on light blue tint" />
+              </div>
+              <div class="surface-label">Soft Tint <code>#E8F0FE</code></div>
+            </div>
+            <div class="surface-tile">
+              <div class="surface-preview is-charcoal">
+                <img src="assets/antigravity-icon__full-color.png" alt="Icon on slate background" />
+              </div>
+              <div class="surface-label">Slate <code>#1E293B</code></div>
+            </div>
+            <div class="surface-tile">
+              <div class="surface-preview is-dark">
+                <img src="assets/antigravity-icon__full-color.png" alt="Icon on deep navy background" />
+              </div>
+              <div class="surface-label">Deep Navy <code>#0F172A</code></div>
+            </div>
+          </div>
+
+          <div class="scale-strip reveal" aria-label="Icon scale preview">
+            <div class="scale-item">
+              <img src="assets/antigravity-icon__full-color.png" alt="" width="16" height="16" />
+              <span>16 px</span>
+            </div>
+            <div class="scale-item">
+              <img src="assets/antigravity-icon__full-color.png" alt="" width="32" height="32" />
+              <span>32 px</span>
+            </div>
+            <div class="scale-item">
+              <img src="assets/antigravity-icon__full-color.png" alt="" width="48" height="48" />
+              <span>48 px</span>
+            </div>
+            <div class="scale-item">
+              <img src="assets/antigravity-icon__full-color.png" alt="" width="64" height="64" />
+              <span>64 px</span>
+            </div>
+            <div class="scale-item">
+              <img src="assets/antigravity-icon__full-color.png" alt="" width="96" height="96" />
+              <span>96 px</span>
+            </div>
+            <div class="scale-item">
+              <img src="assets/antigravity-icon__full-color.png" alt="" width="128" height="128" />
+              <span>128 px</span>
+            </div>
+          </div>
+
+          <div class="table-wrap reveal">
+            <table class="spec-table">
+              <tbody>
+                <tr>
+                  <th scope="row">File Name</th>
+                  <td>antigravity-icon__full-color.png</td>
+                </tr>
+                <tr>
+                  <th scope="row">Format &amp; Mode</th>
+                  <td>PNG, 32-bit RGBA (Alpha Transparency)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Canvas Dimensions</th>
+                  <td>540 &times; 540 px (1 : 1 square)</td>
+                </tr>
+                <tr>
+                  <th scope="row">File Size</th>
+                  <td>60,362 bytes (58.9 KB)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Glyph Bounds</th>
+                  <td>401 &times; 371 px (x: 68&ndash;468, y: 84&ndash;454)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Outer Safe Margins</th>
+                  <td>Top 84 px &middot; Bottom 85 px &middot; Left 68 px &middot; Right 71 px</td>
+                </tr>
+                <tr>
+                  <th scope="row">Dominant Hue Family</th>
+                  <td>Blue (65.7% of opaque pixels)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mean Opaque Color</th>
+                  <td>#6089C1 (RGB 96, 137, 193)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="deploy-card reveal">
+            <div>
+              <h3>Ready to publish on GitHub Pages</h3>
+              <p>
+                This static site has zero build steps or external package dependencies. Upload the
+                repository files directly to GitHub, enable <strong>Settings &rarr; Pages</strong> on
+                your main branch, and it goes live immediately.
+              </p>
+              <div class="file-pills">
+                <span class="file-pill">index.html</span>
+                <span class="file-pill">styles.css</span>
+                <span class="file-pill">script.js</span>
+                <span class="file-pill">assets/antigravity-icon__full-color.png</span>
+                <span class="file-pill">README.md</span>
+                <span class="file-pill">.nojekyll</span>
+                <span class="file-pill">.gitignore</span>
+              </div>
+            </div>
+            <a
+              href="assets/antigravity-icon__full-color.png"
+              download="antigravity-icon__full-color.png"
+              class="btn btn-primary"
+              id="deploy-download-btn"
+            >
+              Download Asset
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Antigravity Mark &middot; Static visual analysis generated for GitHub Pages.</span>
+        <div class="footer-links">
+          <a href="#top">Back to top</a>
+          <a href="#color-system">Palette</a>
+          <a href="#geometry">Geometry</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
